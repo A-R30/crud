@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, sans-serif; */
+}
+
+body {
+    background: #222;
+    color: #fff;
+    font-family: system-ui;
+}
+
+.crud {
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+}
+
+/* العنوان */
+.head {
+    text-align: center;
+    margin: 10px 0;
+    text-transform: uppercase;
+}
+
+/* المدخلات */
+input {
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 4px;
+    padding: 4px;
+    color: #fff;
+    
+}
+
+input:focus{
+    background: #000;
+    transform: scale(1.1);
+} 
+
+
+
+/* حسبة السعر */
+.price {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+    align-items: center;
+}
+
+#total {
+   background: #a00d02;
+   padding: 5px 2px;
+   border-radius: 4px;
+}
+#total::before{
+    content: 'Total';
+}
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background: #390053;
+    color: #fff;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+button:hover{
+    background: #51025f;
+    letter-spacing: 1px;
+}
+
+/* أزرار البحث */
+.btnSearch {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btnSearch button {
+   width: 45%;
+}
+#deleteAll{
+    margin: 20px;
+}
+
+
+/* الجدول */
+table {
+    width: 100%;
+    table-layout: fixed; 
+    margin:10px 0 ;
+    text-align: center;
+    
+}
+
+table th, 
+table td {
+    
+    padding: 8px;
+    text-align: center;
+    white-space: nowrap;   /* يمنع الكلمة تتكسر */
+    overflow: hidden;
+    text-overflow: ellipsis; 
+    
+}
+
+table th {
+text-transform: uppercase;
+    
+}
+th,td{
+    padding: 5px;
+}
+
+/* شاشات أصغر */
+@media (max-width: 768px) {
+    table {
+        font-size: 0.8rem;
+    }
+    table th, table td {
+        padding: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+    table {
+        font-size: 0.7rem;
+    }
+    table th, table td {
+        padding: 4px;
+    }
+}
